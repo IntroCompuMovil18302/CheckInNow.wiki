@@ -7,3 +7,6 @@
 * [Miguel Gutierrez.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/miguel)
 * [William Moreno.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/william)
 * [Carlos Restrepo.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/carlos)
+
+**Entregas**
+* [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/jairo)
