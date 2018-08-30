@@ -10,3 +10,5 @@
 2. ### Miguel Gutierrez.
 3. ### William Moreno.
 4. ### Carlos Restrepo.
+
+[Jairo Combita.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/biografia/jairo.md)
