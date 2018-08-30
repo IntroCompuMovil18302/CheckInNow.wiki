@@ -3,7 +3,7 @@
 # Bienvenido a la Wiki de Rhino Corps.
 
 # Documentos del Proyecto Check-In-Know
-![](http://datainfox.com/wp-content/uploads/2016/03/airbnb-quito-1.jpg)
+![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/apartamento.jpg)
 
 ## Integrantes:
 1. ### Jairo Combita.
