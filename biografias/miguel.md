@@ -2,7 +2,7 @@
 ***
 # Bienvenido a la mini-Biografia de.
   * # Miguel Ángel Gutiérrez
-  ![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Miguel.jpg)
+  ![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Miguell.jpg)
 * [Volver](https://github.com/IntroCompuMovil18302/CheckInNow/wiki)
 ## Información
   
