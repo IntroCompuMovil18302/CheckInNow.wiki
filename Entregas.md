@@ -7,7 +7,7 @@
 ## Entregas:
 
 1. ### [Casos de Uso](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/casosdeuso.jpg)
-2. ### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/Clases.jpg)
+2. ### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Clases.jpg)
 3. ### Mockups
 * #### [Mockups 1](https://www.fluidui.com/editor/live/project/p_ihbxho388JKErfw1zF4inZLmqdm4gb3W)
 * #### [Mockups 2](https://www.fluidui.com/editor/live/project/p_XJRzywqx853QgfD2LPwxianiqw0RIkzl.1535039100216)
