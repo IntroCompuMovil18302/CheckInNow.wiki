@@ -1,1 +1,0 @@
-https://github.com/IntroCompuMovil18302/CheckInNow/blob/master/Proyecto%20compumovil/Clases.jpg
