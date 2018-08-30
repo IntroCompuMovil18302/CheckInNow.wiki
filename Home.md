@@ -12,3 +12,11 @@
 3. ### [William Moreno.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/william)
 4. ### [Carlos Restrepo.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/carlos)
 
+![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/linea.jpg)
+<br><br><br>
+# [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/Entregas)
+
+A la fecha del 30 de Agosto encontrará todas las entregas solicitadas por el Ingeniero. 
+<br><br><br><br>
+
+![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/linea.jpg)
