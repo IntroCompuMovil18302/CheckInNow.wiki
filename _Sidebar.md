@@ -9,4 +9,4 @@
 * [Carlos Restrepo.](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/carlos)
 
 **Entregas**
-* [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/jairo)
+* [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/entregas)
