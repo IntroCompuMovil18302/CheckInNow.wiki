@@ -20,7 +20,7 @@
 
 # Entrega Final
 1. ### [Codigo Entrega Final](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/Entrega%202/checkinnow)
-2. ### [Carpeta presentación y video](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/Entrega%202/checkinnow)
+2. ### [Carpeta presentación y video](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/3ra%20ENTREGA%20DOCS)
 
 
 
