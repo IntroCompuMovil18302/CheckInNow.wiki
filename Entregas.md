@@ -6,15 +6,15 @@
 
 # Primera Entrega:
 
-1. ### [Casos de Uso](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/casosdeuso.jpg)
-2. ### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Clases.jpg)
-3. ### Mockups
-* #### [Mockups 1](https://www.fluidui.com/editor/live/preview/cF9BbE9PMVdKZlJXbUI2bzc5bFo0Y0pOSmh0RE13dlRSWg==)
-* #### [Mockups 2](https://www.fluidui.com/editor/live/project/p_XJRzywqx853QgfD2LPwxianiqw0RIkzl.1535039100216)
+1. #### [Casos de Uso](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/casosdeuso.jpg)
+2. #### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Clases.jpg)
+3. #### Mockups
+* ##### [Mockups 1](https://www.fluidui.com/editor/live/preview/cF9BbE9PMVdKZlJXbUI2bzc5bFo0Y0pOSmh0RE13dlRSWg==)
+* ##### [Mockups 2](https://www.fluidui.com/editor/live/project/p_XJRzywqx853QgfD2LPwxianiqw0RIkzl.1535039100216)
 <br>
 
 ## Codigo del proyecto Entrega #1
-1. ## [Codigo 1ra Entrega](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/EntregaICM1)
+1. #### [Codigo 1ra Entrega](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/EntregaICM1)
 
 <br>
 
