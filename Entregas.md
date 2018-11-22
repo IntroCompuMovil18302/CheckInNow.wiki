@@ -4,7 +4,7 @@
 # Documentos del Proyecto Check-In-Know
 ![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/entregas.jpg)
 
-# Primera Entrega:
+## Primera Entrega:
 
 1. #### [Casos de Uso](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/casosdeuso.jpg)
 2. #### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Clases.jpg)
