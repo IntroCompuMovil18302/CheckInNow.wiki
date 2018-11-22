@@ -4,7 +4,7 @@
 # Documentos del Proyecto Check-In-Know
 ![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/entregas.jpg)
 
-## Entregas:
+# Primera Entrega:
 
 1. ### [Casos de Uso](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/casosdeuso.jpg)
 2. ### [Diagrama de Clases ](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/Clases.jpg)
@@ -13,7 +13,7 @@
 * #### [Mockups 2](https://www.fluidui.com/editor/live/project/p_XJRzywqx853QgfD2LPwxianiqw0RIkzl.1535039100216)
 <br>
 
-# Codigo del proyecto Entrega #1
+## Codigo del proyecto Entrega #1
 1. ## [Codigo 1ra Entrega](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/EntregaICM1)
 
 <br>
