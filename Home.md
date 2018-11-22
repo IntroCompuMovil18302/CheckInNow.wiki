@@ -16,7 +16,7 @@
 <br><br><br>
 # [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/Entregas)
 
-A la fecha del 30 de Agosto encontrará todas las entregas solicitadas por el Ingeniero. 
+A la fecha del 22 de Noviembre encontrará todas las entregas solicitadas por el Ingeniero Carlos Parra. 
 <br><br><br><br>
 
 ![](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/src/linea.jpg)
