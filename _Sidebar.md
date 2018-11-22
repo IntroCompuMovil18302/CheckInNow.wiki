@@ -12,6 +12,6 @@
 
 * [Entregas](https://github.com/IntroCompuMovil18302/CheckInNow/wiki/Entregas)
 
-**Codigo**
+**Codigo Principal**
 
-* [Codigo 1ra Entrega](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/EntregaICM1)
+* [Codigo Entrega](https://github.com/IntroCompuMovil18302/CheckInNow/tree/master/Entrega%202/checkinnow)
